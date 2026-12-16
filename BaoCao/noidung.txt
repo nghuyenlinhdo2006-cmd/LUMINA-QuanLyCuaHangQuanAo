@@ -1,0 +1,774 @@
+@@center HỌC VIỆN NGÂN HÀNG
+@@center KHOA CÔNG NGHỆ THÔNG TIN VÀ KINH TẾ SỐ
+@@center ______________
+@@title BÁO CÁO BÀI TẬP LỚN
+@@center HỌC PHẦN: LẬP TRÌNH .NET
+@@center ĐỀ TÀI: XÂY DỰNG HỆ THỐNG QUẢN LÝ CỬA HÀNG THỜI TRANG LUMINA
+Giảng viên hướng dẫn: ThS. Lê Cẩm Tú
+Mã lớp học phần: 261IS25A01
+Nhóm thực hiện: Nhóm 5
+@@center Hà Nội, tháng 11 năm 2026
+@@page
+@@center HỌC VIỆN NGÂN HÀNG
+@@center KHOA CÔNG NGHỆ THÔNG TIN VÀ KINH TẾ SỐ
+@@title BÁO CÁO BÀI TẬP LỚN
+@@center ĐỀ TÀI: XÂY DỰNG HỆ THỐNG QUẢN LÝ CỬA HÀNG THỜI TRANG LUMINA
+Danh sách sinh viên thực hiện:
+| STT | Họ và tên | Mã sinh viên | Lớp |
+| 1 | Ngô Kim Ngân | 27A4042967 | K27CNTTB |
+| 2 | Trần Thị Mỹ Duyên | 27A4042921 | K27CNTTB |
+| 3 | Nguyễn Huyền Linh | 27A4042957 | K27CNTTB |
+| 4 | Nguyễn Thị Minh Thu | 27A4042989 | K27CNTTB |
+| 5 | Nguyễn Khánh Vân | 27A4043002 | K27CNTTB |
+@@center Hà Nội, tháng 11 năm 2026
+@@page
+# BẢNG PHÂN CHIA CÔNG VIỆC
+!! Điền đúng công việc thực tế của từng người. Tổng đóng góp phải bằng 100%. Gợi ý bên dưới chỉ là phương án chia theo các chương, nhóm sửa lại cho khớp thực tế.
+| Họ và tên | Mã SV | Công việc | Đóng góp |
+| Ngô Kim Ngân | 27A4042967 | [[Ví dụ: điều phối nhóm, Chương 1, tổng hợp và định dạng Word]] | [[20%]] |
+| Trần Thị Mỹ Duyên | 27A4042921 | [[Ví dụ: sơ đồ luồng màn hình, kịch bản tương tác, Chương 2.4–2.5]] | [[20%]] |
+| Nguyễn Huyền Linh | 27A4042957 | [[Ví dụ: thiết kế CSDL (ERD), Chương 3]] | [[20%]] |
+| Nguyễn Thị Minh Thu | 27A4042989 | [[Ví dụ: xây dựng form, Chương 4]] | [[20%]] |
+| Nguyễn Khánh Vân | 27A4043002 | [[Ví dụ: mockup, kiểm thử, Chương 5–6]] | [[20%]] |
+# MINH CHỨNG LÀM VIỆC NHÓM
+!! Dán ảnh chụp các buổi họp nhóm (Zoom/Meet/Teams), ảnh chụp tin nhắn phân công, ảnh lịch sử commit GitHub. Mỗi ảnh có chú thích ngày và nội dung.
+# LỜI CẢM ƠN
+Trước hết, nhóm 5 xin gửi lời cảm ơn chân thành đến Ban Giám hiệu nhà trường và các thầy cô đã tạo điều kiện để nhóm có cơ hội học tập, nghiên cứu và vận dụng những kiến thức đã được trang bị vào thực tế thông qua bài tập lớn.
+Đặc biệt, nhóm xin gửi lời cảm ơn sâu sắc đến cô ThS. Lê Cẩm Tú, người đã tận tình hướng dẫn, hỗ trợ và đưa ra những ý kiến đóng góp quý báu trong suốt quá trình nhóm thực hiện đề tài.
+Trong quá trình thực hiện, dù các thành viên đã cố gắng nhưng do kiến thức chuyên môn và kinh nghiệm thực tế còn hạn chế nên bài làm khó tránh khỏi thiếu sót. Nhóm rất mong nhận được những nhận xét và góp ý từ cô để hoàn thiện bài tập lớn tốt hơn.
+Nhóm 5 xin chân thành cảm ơn!
+# LỜI CAM ĐOAN
+Nhóm 5 xin cam đoan bài tập lớn với đề tài "Xây dựng hệ thống quản lý cửa hàng thời trang LUMINA" là kết quả của quá trình học tập, nghiên cứu và thực hiện của các thành viên trong nhóm dưới sự hướng dẫn của cô ThS. Lê Cẩm Tú.
+Các nội dung trình bày trong báo cáo được xây dựng dựa trên quá trình tìm hiểu, phân tích và thực hành của nhóm. Các tài liệu, kiến thức và nguồn tham khảo được sử dụng đều được chọn lọc và ghi nhận phù hợp. Nhóm không sao chép nội dung từ các bài làm khác. Nhóm xin hoàn toàn chịu trách nhiệm về tính trung thực của những nội dung đã trình bày trong báo cáo.
+# MỤC LỤC
+@@toc
+@@page
+# DANH MỤC BẢNG BIỂU
+!! Sau khi hoàn thiện, đánh dấu chú thích "Bảng x.y" bằng Insert Caption trong Word rồi chọn References > Insert Table of Figures để tạo danh mục tự động.
+# DANH MỤC HÌNH ẢNH
+!! Tương tự: dùng Insert Caption cho mọi hình ("Hình 4.1"...) rồi tạo Table of Figures.
+# DANH MỤC TỪ VIẾT TẮT
+| Viết tắt | Ý nghĩa |
+| BLL | Business Logic Layer – lớp xử lý nghiệp vụ |
+| DAL | Data Access Layer – lớp truy cập dữ liệu |
+| GUI | Graphical User Interface – lớp giao diện |
+| DTO | Data Transfer Object – đối tượng truyền dữ liệu giữa các lớp |
+| ERD | Entity Relationship Diagram – sơ đồ thực thể – mối quan hệ |
+| EF Core | Entity Framework Core – bộ ánh xạ đối tượng – quan hệ |
+| 3NF | Third Normal Form – dạng chuẩn 3 |
+| PBKDF2 | Password-Based Key Derivation Function 2 – hàm băm mật khẩu |
+@@page
+# CHƯƠNG 1: TỔNG QUAN ĐỀ TÀI
+## 1.1. Giới thiệu đề tài
+Trong những năm gần đây, ngành kinh doanh thời trang ngày càng phát triển, nhu cầu mua sắm quần áo, giày dép và phụ kiện của khách hàng cũng ngày càng đa dạng. Điều này khiến các cửa hàng thời trang phải quản lý một lượng lớn sản phẩm, hàng hóa và các hoạt động kinh doanh diễn ra mỗi ngày.
+Trong quá trình kinh doanh, cửa hàng cần thực hiện nhiều công việc như quản lý thông tin sản phẩm, danh mục hàng hóa, nhà cung cấp, nhân viên, khách hàng, nhập hàng, bán hàng, đổi hàng và theo dõi số lượng hàng tồn kho. Nếu những công việc này được thực hiện hoàn toàn bằng phương pháp thủ công hoặc các công cụ quản lý đơn giản thì sẽ mất nhiều thời gian, dễ xảy ra sai sót và gây khó khăn trong việc tra cứu, tổng hợp thông tin.
+Xuất phát từ thực tế đó, nhóm xây dựng hệ thống quản lý cửa hàng thời trang LUMINA, là ứng dụng desktop viết bằng C# trên nền tảng Windows Forms, sử dụng SQL Server để lưu trữ dữ liệu, giúp lưu trữ và xử lý tập trung các thông tin liên quan đến hoạt động kinh doanh.
+## 1.2. Lý do chọn đề tài
+Hiện nay, thời trang là lĩnh vực kinh doanh có tính cạnh tranh cao, đòi hỏi cửa hàng không chỉ quan tâm đến chất lượng sản phẩm và dịch vụ mà còn phải chú trọng đến cách thức quản lý và vận hành. Khi số lượng sản phẩm và khách hàng ngày càng tăng, việc quản lý bằng phương pháp truyền thống không còn phù hợp, đặc biệt với những cửa hàng có nhiều mặt hàng với kích thước, màu sắc và mức giá khác nhau.
+Bên cạnh đó, việc ứng dụng công nghệ thông tin vào hoạt động quản lý đang trở thành xu hướng phổ biến. Phần mềm quản lý giúp giảm bớt công việc thủ công, tiết kiệm thời gian, hạn chế nhầm lẫn và hỗ trợ người quản lý ra quyết định chính xác hơn.
+Ngoài ra, nhóm lựa chọn đề tài nhằm vận dụng kiến thức đã học (lập trình C#, Windows Forms, Entity Framework Core, thiết kế cơ sở dữ liệu SQL Server, kiến trúc 3 lớp) vào xây dựng một sản phẩm phần mềm có tính ứng dụng, đồng thời thực hành các bước phân tích yêu cầu, thiết kế, lập trình và kiểm thử hệ thống.
+Theo báo cáo về thương mại điện tử Việt Nam, quy mô thị trường thương mại điện tử năm 2024 đạt khoảng 32 tỷ USD, tăng khoảng 27% so với năm trước (International Trade Administration – Vietnam eCommerce). Vì vậy, ứng dụng công nghệ thông tin vào quản lý cửa hàng thời trang là hướng đi cần thiết.
+## 1.3. Mục tiêu của hệ thống
+Mục tiêu tổng quát: xây dựng phần mềm hỗ trợ quản lý toàn bộ quy trình vận hành của cửa hàng thời trang LUMINA, từ danh mục, nhập hàng, bán hàng, đổi hàng cho đến báo cáo thống kê.
+Mục tiêu cụ thể:
+- Quản lý sản phẩm theo biến thể (sản phẩm – màu sắc – kích cỡ), theo dõi tồn kho chi tiết từng biến thể và không cho phép tồn kho âm.
+- Số hóa quy trình nhập hàng từ nhà cung cấp: lập phiếu, xác nhận nhập kho và tự động cộng tồn kho.
+- Hỗ trợ bán hàng tại quầy: lập hóa đơn, chọn khách hàng, áp dụng giảm giá, chọn phương thức thanh toán, tự động trừ kho và ghi nhận doanh thu.
+- Xử lý nghiệp vụ đổi hàng theo hóa đơn gốc, tính chênh lệch giá và cập nhật tồn kho.
+- Phân quyền theo 04 vai trò: Admin, Nhân viên kho, Nhân viên bán hàng, Kế toán.
+- Cung cấp báo cáo thống kê doanh thu, sản phẩm bán chạy, tồn kho theo màu – cỡ và tình hình đơn hàng.
+- Lưu lịch sử biến động kho để truy vết mọi giao dịch.
+## 1.4. Tính cấp thiết của đề tài
+Trong hoạt động kinh doanh thời trang, số lượng sản phẩm thường xuyên thay đổi do quá trình nhập hàng, bán hàng và cập nhật mẫu mã mới. Mỗi sản phẩm có thể có nhiều đặc điểm khác nhau như kích thước, màu sắc và giá bán. Nếu không có phương pháp quản lý phù hợp, cửa hàng rất dễ gặp khó khăn trong việc kiểm soát hàng hóa, xác định số lượng tồn kho và cập nhật thông tin sản phẩm.
+Các hoạt động như lập hóa đơn, tính tiền, quản lý thông tin khách hàng và thống kê doanh thu cũng cần được thực hiện chính xác. Xử lý thủ công không chỉ làm tăng khối lượng công việc mà còn có thể dẫn đến sai sót, thất lạc dữ liệu.
+Theo số liệu từ Cục Thống kê Việt Nam, tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng năm 2025 đạt 7.008,9 nghìn tỷ đồng, tăng 9,2% so với năm 2024 (Cục Thống kê Việt Nam – Tình hình kinh tế xã hội quý IV và năm 2025). Điều này cho thấy hoạt động tiêu dùng trong nước tiếp tục phát triển, các cửa hàng bán lẻ, trong đó có ngành thời trang, cần phương pháp quản lý phù hợp để kiểm soát hàng hóa và doanh thu.
+## 1.5. Ý tưởng, thành lập và tên gọi hệ thống
+### 1.5.1. Ý tưởng
+Từ những khó khăn thường gặp trong quản lý cửa hàng thời trang, nhóm đề xuất xây dựng một phần mềm quản lý các hoạt động chính của cửa hàng trên cùng một nền tảng, với giao diện trực quan, dễ sử dụng và chia thành các chức năng riêng biệt. Người dùng có thể thêm, sửa, tìm kiếm và cập nhật thông tin sản phẩm, khách hàng, nhà cung cấp cũng như quản lý hoạt động nhập hàng, bán hàng, đổi hàng. Hệ thống tự động cập nhật số lượng tồn sau mỗi giao dịch và cung cấp báo cáo cho người quản lý.
+### 1.5.2. Ý nghĩa tên gọi LUMINA
+Tên LUMINA có nguồn gốc từ tiếng Latin, gắn với ý nghĩa về ánh sáng và sự tỏa sáng, tượng trưng cho vẻ đẹp, sự tự tin và nét cá tính riêng của mỗi người. Với thương hiệu LUMINA, nhóm mong muốn xây dựng hình ảnh một cửa hàng thời trang trẻ trung, thanh lịch, bắt kịp xu hướng. Khẩu hiệu: LUMINA – Shine in your own way (Tỏa sáng theo cách riêng của bạn).
+### 1.5.3. Quá trình thực hiện
+Nhóm tìm hiểu quy trình hoạt động của cửa hàng thời trang (nhập hàng, lưu kho, bán hàng, đổi hàng, thống kê), sau đó phân tích và thiết kế hệ thống, xây dựng cơ sở dữ liệu, thiết kế giao diện, lập trình chức năng và kiểm thử. Kết quả là một hệ thống đáp ứng các nghiệp vụ cơ bản và có khả năng mở rộng trong tương lai.
+## 1.6. Phạm vi và đối tượng sử dụng
+Phạm vi: hệ thống phục vụ một cửa hàng thời trang bán lẻ tại quầy, gồm các nghiệp vụ quản trị tài khoản, danh mục, sản phẩm – biến thể, nhà cung cấp, khách hàng, nhập kho, tồn kho, bán hàng, đơn hàng, đổi hàng và báo cáo. Hệ thống không bao gồm bán hàng trực tuyến, tích hợp cổng thanh toán và quản lý chấm công – lương nhân viên.
+Đối tượng sử dụng gồm 04 vai trò:
+| Vai trò | Nhiệm vụ chính |
+| Admin (Quản trị viên) | Quản lý tài khoản, danh mục, sản phẩm, nhà cung cấp, khách hàng; lập hóa đơn; xem các chứng từ và tổng quan |
+| Nhân viên kho | Quản lý sản phẩm, danh mục, nhà cung cấp; lập và xác nhận phiếu nhập; theo dõi tồn kho |
+| Nhân viên bán hàng | Bán hàng tại quầy, quản lý đơn hàng, hủy đơn chờ xác nhận, đổi hàng, quản lý khách hàng |
+| Kế toán | Xem sản phẩm, danh mục, nhà cung cấp, khách hàng, phiếu nhập, đơn hàng, đổi hàng, tồn kho và báo cáo thống kê (chỉ xem) |
+## 1.7. Công nghệ và công cụ sử dụng
+| Thành phần | Công nghệ / công cụ |
+| Ngôn ngữ lập trình | C# |
+| Nền tảng | .NET 10 (net10.0-windows), Windows Forms |
+| Truy cập dữ liệu | Entity Framework Core 10 (Microsoft.EntityFrameworkCore.SqlServer) |
+| Cơ sở dữ liệu | Microsoft SQL Server |
+| Cấu hình, DI | Microsoft.Extensions.Hosting (Dependency Injection) |
+| Bảo mật | PBKDF2-SHA256 (210.000 vòng lặp, salt ngẫu nhiên 16 byte) |
+| Kiến trúc | 3 lớp: GUI – BLL – DAL, kèm DTO và Common |
+| Công cụ | [[Visual Studio 2022/2026, SSMS, GitHub, draw.io (vẽ sơ đồ), Figma (mockup) – sửa theo công cụ nhóm thực sự dùng]] |
+@@page
+# CHƯƠNG 2: PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG
+## 2.1. Mô tả bài toán chi tiết
+### 2.1.1. Giới thiệu bài toán
+Cửa hàng thời trang Lumina kinh doanh các sản phẩm thời trang với nhiều mẫu mã, thương hiệu, màu sắc và kích cỡ khác nhau. Trong quá trình hoạt động, cửa hàng phải thực hiện nhiều công việc như quản lý sản phẩm, nhập hàng từ nhà cung cấp, theo dõi số lượng tồn kho, bán hàng, quản lý khách hàng, xử lý giao dịch đổi hàng và thống kê doanh thu.
+Đặc biệt, mỗi sản phẩm có thể có nhiều biến thể về màu sắc và kích cỡ nên việc quản lý tồn kho phải được thực hiện chi tiết theo từng biến thể để hạn chế nhầm lẫn và sai lệch số liệu. Vì vậy cần xây dựng hệ thống quản lý cửa hàng Lumina nhằm số hóa các nghiệp vụ, hỗ trợ nhân viên làm việc nhanh chóng, chính xác.
+### 2.1.2. Phân tích chức năng theo 04 vai trò
+Hệ thống phân tách chặt chẽ quyền hạn theo 04 vai trò. Mỗi chức năng có hai mức quyền: quyền XEM (được vào màn hình) và quyền GHI (thêm, sửa, xóa, xác nhận chứng từ). Ma trận phân quyền được cài đặt trong lớp PhanQuyen:
+| Chức năng | Admin | Nhân viên kho | Nhân viên bán hàng | Kế toán |
+| Tổng quan | Xem | Xem | Xem | Xem |
+| Quản lý người dùng | Xem + Ghi | – | – | – |
+| Sản phẩm | Xem + Ghi | Xem + Ghi | Chỉ xem | Chỉ xem |
+| Danh mục | Xem + Ghi | Xem + Ghi | Chỉ xem | Chỉ xem |
+| Nhà cung cấp | Xem + Ghi | Xem + Ghi | – | Chỉ xem |
+| Khách hàng | Xem + Ghi | – | Xem + Ghi | Chỉ xem |
+| Nhập kho | Chỉ xem | Xem + Ghi | – | Chỉ xem |
+| Tồn kho | Chỉ xem | Xem + Ghi | Chỉ xem | Chỉ xem |
+| Bán hàng | Xem + Ghi | – | Xem + Ghi | – |
+| Đơn hàng | Xem + Ghi | – | Xem + Ghi (kèm hủy đơn) | Chỉ xem |
+| Đổi hàng | Chỉ xem | – | Xem + Ghi | Chỉ xem |
+| Báo cáo / thống kê | Chỉ xem | – | – | Chỉ xem |
+Ghi chú: quyền hủy đơn chờ xác nhận (HuyDon) chỉ dành cho Nhân viên bán hàng. Admin có toàn quyền quản trị dữ liệu nền nhưng chịu ràng buộc toàn vẹn dữ liệu: không được xóa cứng danh mục hoặc chứng từ đã phát sinh giao dịch lịch sử.
+!! Đối chiếu bảng trên với Chương 2 bản nháp cũ của nhóm (mục 2.1.2) rồi thống nhất một phiên bản. Bảng này lấy theo code thực tế (PhanQuyen.cs), ví dụ Admin hiện có quyền lập hóa đơn và Kế toán không có quyền Bán hàng.
+### 2.1.3. Quản lý danh mục
+Danh mục gồm thương hiệu, màu sắc, kích cỡ, nhà cung cấp và khách hàng. Mỗi danh mục hỗ trợ thêm mới, chỉnh sửa, tìm kiếm, lọc và cập nhật trạng thái (Hoạt động / Ngừng). Thương hiệu có thể gán nhà cung cấp, màu sắc có mã màu hiển thị. Tên thương hiệu, màu sắc, kích cỡ là duy nhất; số điện thoại khách hàng và nhà cung cấp, email tài khoản là duy nhất khi có giá trị.
+### 2.1.4. Quản lý sản phẩm và tồn kho theo biến thể
+Một sản phẩm thuộc một thương hiệu và có nhiều biến thể. Mỗi biến thể là tổ hợp duy nhất Sản phẩm – Màu sắc – Kích cỡ, có giá nhập, giá bán, số lượng tồn và trạng thái. Hệ thống không cho tạo biến thể trùng và không cho phép tồn kho âm (ràng buộc CHECK ở CSDL và kiểm tra ở lớp nghiệp vụ). Tồn kho chỉ thay đổi thông qua các giao dịch nhập hàng, bán hàng, hủy đơn, đổi hàng hoặc điều chỉnh, và mọi thay đổi đều được ghi vào bảng lịch sử kho.
+### 2.1.5. Quản lý tài khoản và phân quyền người dùng
+Admin tạo tài khoản, gán một trong bốn vai trò, cập nhật thông tin, đặt lại mật khẩu, khóa hoặc mở khóa tài khoản. Mật khẩu không lưu dạng gốc mà được băm bằng PBKDF2-SHA256 với salt ngẫu nhiên. Khi đăng nhập, hệ thống kiểm tra tên đăng nhập, mật khẩu, trạng thái tài khoản và vai trò hợp lệ; thông báo lỗi không tiết lộ là sai tên hay sai mật khẩu. Menu chỉ hiển thị các chức năng đúng quyền và quyền được kiểm tra lại tại lớp BLL trước mỗi thao tác.
+### 2.1.6. Quản lý nhập hàng
+Nhân viên kho lập phiếu nhập: chọn nhà cung cấp, thêm các biến thể cần nhập kèm số lượng (lớn hơn 0) và đơn giá nhập (lớn hơn 0). Phiếu có thể lưu ở trạng thái Chờ xác nhận (được sửa) hoặc xác nhận ngay. Khi xác nhận, phiếu chuyển sang Đã nhập kho, bị khóa chỉnh sửa và tồn kho từng biến thể được cộng tương ứng trong một giao dịch (transaction); nếu có lỗi thì hoàn tác toàn bộ.
+### 2.1.7. Quản lý bán hàng và đơn hàng
+Nhân viên bán hàng chọn sản phẩm, biến thể (màu – cỡ), số lượng, chọn khách hàng (hoặc khách lẻ), nhập giảm giá và chọn phương thức thanh toán (Tiền mặt, Chuyển khoản, Thẻ). Đơn có thể ở ba trạng thái:
+- Chờ xác nhận: đơn đặt trước, chưa trừ kho và chưa ghi doanh thu.
+- Hoàn tất: khách đã thanh toán, hệ thống kiểm tra tồn kho, trừ kho và ghi nhận doanh thu.
+- Đã hủy: đơn bị hủy, không tính vào doanh thu (nếu đơn đã trừ kho thì hoàn kho).
+Giá bán và tồn kho luôn được lấy lại từ CSDL khi lưu đơn, không tin số liệu gửi từ giao diện. Giảm giá được giới hạn trong khoảng từ 0 đến tổng tiền hàng. Đơn đã hoàn tất không hủy trực tiếp; muốn thay đổi phải dùng nghiệp vụ đổi hàng.
+### 2.1.8. Quản lý đổi hàng
+Chỉ lập phiếu trên hóa đơn gốc ở trạng thái Hoàn tất. Số lượng đổi không vượt quá số lượng đã mua sau khi trừ các lần đổi trước. Cửa hàng chỉ áp dụng đổi hàng, không nhận trả hàng hoàn tiền, do đó bắt buộc chọn sản phẩm thay thế. Hệ thống ghi nhận biến thể cũ và biến thể mới, kiểm tra tồn biến thể mới, tính chênh lệch giá (khách trả thêm nếu hàng mới đắt hơn), cộng tồn biến thể cũ và trừ tồn biến thể mới. Lý do đổi chọn từ danh sách: Không vừa kích cỡ, Sản phẩm bị lỗi, Khách đổi ý, Khác.
+### 2.1.9. Thống kê và báo cáo
+Báo cáo theo khoảng ngày, gom theo ngày, tháng hoặc năm gồm: tổng doanh thu, biểu đồ doanh thu, sản phẩm bán chạy, tồn kho theo màu sắc – kích cỡ, số đơn hoàn tất, chờ xác nhận và đã hủy. Trang Tổng quan hiển thị nhanh các chỉ số chính.
+### 2.1.10. Yêu cầu về tính toàn vẹn và an toàn dữ liệu
+- Khóa chính, khóa ngoại, UNIQUE, CHECK và DEFAULT được khai báo ở mức CSDL.
+- Mọi nghiệp vụ làm thay đổi tồn kho được thực hiện trong transaction (EF Core, có execution strategy tự thử lại khi lỗi kết nối tạm thời).
+- Không xóa cứng dữ liệu đã phát sinh giao dịch; dùng trạng thái Ngừng hoạt động.
+- Mật khẩu được băm; thao tác ghi được kiểm tra quyền ở lớp BLL.
+## 2.2. Mô tả nghiệp vụ hệ thống
+### 2.2.1. Dữ liệu đầu vào (Input)
+| Nhóm | Dữ liệu đầu vào |
+| Tài khoản | Tên đăng nhập, mật khẩu, họ tên, email, số điện thoại, vai trò, trạng thái |
+| Danh mục | Tên và mô tả thương hiệu; tên và mã màu; tên kích cỡ; thông tin nhà cung cấp, khách hàng |
+| Sản phẩm | Tên, mô tả, hình ảnh, thương hiệu; biến thể (màu, cỡ, giá nhập, giá bán) |
+| Nhập hàng | Nhà cung cấp, ngày nhập, danh sách biến thể – số lượng – đơn giá nhập, ghi chú |
+| Bán hàng | Khách hàng, giỏ hàng (biến thể, số lượng), giảm giá, phương thức thanh toán |
+| Đổi hàng | Mã hóa đơn gốc, dòng hàng, số lượng đổi, biến thể thay thế, lý do |
+| Báo cáo | Khoảng ngày và cách gom nhóm (ngày/tháng/năm) |
+### 2.2.2. Thông tin đầu ra (Output)
+- Danh sách và chi tiết sản phẩm, biến thể, tồn kho, lịch sử biến động kho.
+- Phiếu nhập, hóa đơn bán hàng, phiếu đổi hàng (có thể in chứng từ).
+- Lịch sử mua hàng của khách hàng.
+- Báo cáo doanh thu, sản phẩm bán chạy, tồn kho theo màu – cỡ, thống kê đơn hàng.
+### 2.2.3. Các quy tắc nghiệp vụ bắt buộc (Business Rules)
+| Mã | Quy tắc |
+| BR01 | Tồn kho từng biến thể không được âm (CK_BienThe_Ton và kiểm tra trong lịch sử kho) |
+| BR02 | Mỗi tổ hợp Sản phẩm – Màu sắc – Kích cỡ chỉ có một biến thể (UQ_BienThe) |
+| BR03 | Số lượng nhập, số lượng bán phải lớn hơn 0; đơn giá nhập lớn hơn 0; giá bán, giá nhập không âm |
+| BR04 | Phiếu nhập đã nhập kho không được sửa; chỉ phiếu Chờ xác nhận mới được xác nhận |
+| BR05 | Khi bán hoàn tất phải đủ tồn kho; giá lấy từ CSDL, không lấy từ giao diện |
+| BR06 | Giảm giá nằm trong khoảng từ 0 đến tổng tiền hàng |
+| BR07 | Đơn đã hoàn tất không được hủy trực tiếp; chỉ xử lý qua đổi hàng |
+| BR08 | Chỉ đổi hàng trên đơn đã hoàn tất; tổng số lượng đổi không vượt số đã mua |
+| BR09 | Không nhận trả hàng hoàn tiền; bắt buộc có sản phẩm thay thế |
+| BR10 | Mọi thay đổi tồn kho phải ghi lịch sử kho (loại: NhapHang, BanHang, TraHang, DoiHang, HuyDon, DieuChinh) |
+| BR11 | Số điện thoại khách hàng, nhà cung cấp và email tài khoản không trùng |
+| BR12 | Không xóa cứng danh mục/chứng từ đã phát sinh giao dịch |
+### 2.2.4. Bảng trạng thái hợp lệ và thời điểm cập nhật dữ liệu
+| Đối tượng | Trạng thái | Cập nhật tồn kho / doanh thu |
+| Phiếu nhập | ChoXacNhan → DaNhapKho | Cộng tồn khi xác nhận |
+| Hóa đơn | ChoXacNhan → DaHoanTat | Trừ tồn và ghi doanh thu khi hoàn tất |
+| Hóa đơn | ChoXacNhan → DaHuy | Không ảnh hưởng tồn (chưa trừ) |
+| Phiếu đổi hàng | DaHoanTat | Cộng tồn biến thể cũ, trừ tồn biến thể mới |
+| Tài khoản / danh mục | HoatDong ↔ Ngừng | Không ảnh hưởng tồn |
+!! Kiểm tra lại cách hiển thị trạng thái trên giao diện thực tế (ví dụ "Đang hoạt động", "Ngừng") rồi chỉnh bảng cho khớp.
+### 2.2.5. Quy trình vận hành chi tiết
+#### a. Quy trình xác thực và kiểm soát truy cập
+| Bước | Mô tả |
+| 1 | Người dùng nhập tên đăng nhập và mật khẩu tại FrmLogin |
+| 2 | AuthService tìm tài khoản theo tên đăng nhập; không có thì báo "Sai tên đăng nhập hoặc mật khẩu" |
+| 3 | So khớp mật khẩu với chuỗi PBKDF2 đã lưu; kiểm tra tài khoản đang hoạt động và vai trò hợp lệ |
+| 4 | Thành công: lưu người dùng vào PhienDangNhap, mở FrmMain; menu chỉ hiện chức năng đúng quyền |
+| 5 | Mỗi thao tác ghi gọi YeuCauQuyenGhi; không đủ quyền thì ném thông báo "chỉ được xem" |
+#### b. Quy trình quản trị danh mục và sản phẩm – biến thể
+| Bước | Mô tả |
+| 1 | Nhân viên kho/Admin tạo thương hiệu, màu sắc, kích cỡ (kiểm tra trùng tên) |
+| 2 | Tạo sản phẩm thuộc một thương hiệu |
+| 3 | Thêm biến thể: chọn màu, cỡ, nhập giá nhập, giá bán; hệ thống chặn biến thể trùng |
+| 4 | Ngừng kinh doanh thay cho xóa nếu sản phẩm đã có giao dịch |
+#### c. Quy trình nhập hàng và cập nhật tồn kho
+| Bước | Mô tả |
+| 1 | Nhân viên kho chọn nhà cung cấp, ngày nhập |
+| 2 | Chọn sản phẩm, biến thể, nhập số lượng và đơn giá nhập |
+| 3 | Lưu nháp (ChoXacNhan) hoặc xác nhận nhập kho |
+| 4 | Khi xác nhận: transaction cộng tồn từng biến thể, ghi lịch sử kho loại NhapHang, đổi trạng thái DaNhapKho |
+#### d. Quy trình bán hàng và lập hóa đơn
+| Bước | Mô tả |
+| 1 | Nhân viên tìm sản phẩm (không phân biệt dấu), chọn biến thể còn tồn, thêm vào giỏ |
+| 2 | Chọn khách hàng hoặc khách lẻ, nhập giảm giá, chọn phương thức thanh toán |
+| 3 | Chọn Hoàn tất hoặc Lưu đơn chờ |
+| 4 | Hệ thống kiểm tra dòng hàng, đọc lại giá và tồn từ CSDL, tính tổng tiền |
+| 5 | Hoàn tất: trừ kho, ghi lịch sử kho loại BanHang; Chờ: chỉ lưu hóa đơn |
+#### e. Quy trình đổi hàng
+| Bước | Mô tả |
+| 1 | Nhập mã đơn (DH-0001) hoặc tên khách để tìm đơn hoàn tất gần nhất |
+| 2 | Chọn dòng hàng, số lượng đổi, lý do |
+| 3 | Chọn biến thể thay thế (một hoặc nhiều sản phẩm); hệ thống tính chênh lệch |
+| 4 | Xác nhận: cộng tồn biến thể cũ, trừ tồn biến thể mới, lưu phiếu và chi tiết |
+#### f. Quy trình tổng hợp báo cáo và trực quan hóa
+| Bước | Mô tả |
+| 1 | Kế toán/Admin chọn khoảng ngày và cách gom nhóm |
+| 2 | BaoCaoService kiểm tra quyền và khoảng ngày hợp lệ, gọi BaoCaoRepository |
+| 3 | Hiển thị biểu đồ doanh thu, sản phẩm bán chạy, tồn theo màu – cỡ, số đơn theo trạng thái |
+!! Mỗi quy trình trên cần thêm 1 sơ đồ (flowchart/swimlane) vẽ bằng draw.io hoặc Visio, chèn ngay trước bảng mô tả. Nhóm 1 làm sơ đồ cho từng quy trình.
+## 2.3. Chức năng của hệ thống
+Hệ thống gồm 07 nhóm chức năng chính:
+- Quản trị hệ thống và phân quyền: đăng nhập, đăng xuất, đổi mật khẩu, quản lý tài khoản, phân quyền theo 4 vai trò.
+- Quản lý danh mục: thương hiệu, màu sắc, kích cỡ, nhà cung cấp, khách hàng.
+- Quản lý sản phẩm và tồn kho theo biến thể.
+- Quản lý nhập hàng.
+- Quản lý bán hàng và đơn hàng.
+- Quản lý đổi hàng.
+- Thống kê và báo cáo.
+## 2.4. Sơ đồ Use case
+Bảng danh sách use case theo tác nhân:
+| Tác nhân | Use case |
+| Tất cả vai trò | Đăng nhập, Đăng xuất, Đổi mật khẩu, Xem tổng quan |
+| Admin | Quản lý tài khoản, Quản lý danh mục, Quản lý sản phẩm, Lập hóa đơn, Xem phiếu nhập/đổi hàng/báo cáo |
+| Nhân viên kho | Quản lý sản phẩm – biến thể, Quản lý nhà cung cấp, Lập và xác nhận phiếu nhập, Theo dõi tồn kho |
+| Nhân viên bán hàng | Bán hàng tại quầy, Quản lý đơn hàng, Hủy đơn chờ, Đổi hàng, Quản lý khách hàng, Xem lịch sử mua |
+| Kế toán | Xem chứng từ (phiếu nhập, đơn hàng, đổi hàng), Xem tồn kho, Xem báo cáo thống kê |
+!! Vẽ sơ đồ Use case tổng quát và sơ đồ Use case cho từng vai trò (draw.io/StarUML) dựa vào bảng trên, chèn tại đây. Nên có thêm bảng đặc tả cho 3 use case quan trọng: Bán hàng, Nhập kho, Đổi hàng.
+## 2.5. Thiết kế giao diện và kịch bản tương tác
+### 2.5.1. Sơ đồ luồng màn hình
+Sau khi đăng nhập thành công, người dùng vào form chính FrmMain gồm thanh điều hướng bên trái (sidebar) và vùng nội dung. Mỗi chức năng là một UserControl nạp vào vùng nội dung: Tổng quan, Bán hàng, Đơn hàng, Đổi hàng, Khách hàng, Sản phẩm, Danh mục, Nhà cung cấp, Nhập kho, Tồn kho, Báo cáo thống kê, Người dùng và vai trò. Người dùng có thể đổi mật khẩu (DlgDoiMatKhau) và đăng xuất để quay về màn hình đăng nhập.
+!! Vẽ sơ đồ luồng màn hình (Login → Main → các trang) bằng draw.io và chèn vào đây.
+### 2.5.2. Kịch bản tương tác quy trình trọng tâm
+Kịch bản bán hàng tại quầy: (1) Nhân viên mở trang Bán hàng; (2) gõ tên sản phẩm vào ô tìm kiếm; (3) chọn sản phẩm, chọn màu – cỡ còn tồn rồi thêm vào giỏ; (4) chọn khách hàng, nhập giảm giá, chọn phương thức thanh toán; (5) bấm Hoàn tất; (6) hệ thống thông báo thành công kèm mã đơn và có thể in hóa đơn; nếu thiếu tồn, hệ thống báo "còn X sản phẩm trong kho" và không lưu.
+Kịch bản nhập kho: (1) Nhân viên kho vào trang Nhập kho, chọn nhà cung cấp; (2) thêm biến thể, số lượng, đơn giá; (3) bấm Lưu nháp hoặc Xác nhận nhập kho; (4) tồn kho tăng và phiếu chuyển sang Đã nhập kho.
+Kịch bản đổi hàng: (1) Nhập mã đơn hoặc tên khách; (2) chọn dòng hàng, số lượng, lý do; (3) chọn sản phẩm thay thế; (4) xem chênh lệch rồi xác nhận.
+!! Bổ sung kịch bản dạng bảng (Bước – Hành động người dùng – Phản hồi hệ thống) cho 2–3 quy trình nếu cô yêu cầu.
+### 2.5.3. Thiết kế Mockup / Wireframe các màn hình chính
+!! Chèn mockup (Figma/Balsamiq) hoặc ảnh chụp thực tế cho từng màn hình: 2.5.3.1 Đăng nhập; 2.5.3.2 Tổng quan; 2.5.3.3 Bán hàng; 2.5.3.4 Đơn hàng; 2.5.3.5 Đổi hàng; 2.5.3.6 Khách hàng; 2.5.3.7 Sản phẩm và biến thể; 2.5.3.8 Danh mục; 2.5.3.9 Nhà cung cấp; 2.5.3.10 Nhập kho; 2.5.3.11 Báo cáo thống kê; 2.5.3.12 Người dùng và vai trò. Mỗi màn hình 1 ảnh + 2–3 câu mô tả.
+@@page
+# CHƯƠNG 3: THIẾT KẾ CƠ SỞ DỮ LIỆU
+## 3.1. Thiết kế mức khái niệm
+### 3.1.1. Các kiểu thực thể
+Cơ sở dữ liệu LuminaDB gồm 16 bảng, thiết kế đạt chuẩn 3NF, triển khai trên SQL Server:
+| STT | Thực thể | Ý nghĩa |
+| # | tblVaiTro | Các vai trò phân quyền trong hệ thống |
+| # | tblTaiKhoan | Tài khoản đăng nhập của nhân viên |
+| # | tblThuongHieu | Thương hiệu sản phẩm (có thể gắn nhà cung cấp) |
+| # | tblSanPham | Thông tin chung của từng sản phẩm |
+| # | tblMauSac | Danh mục màu sắc |
+| # | tblKichCo | Danh mục kích cỡ |
+| # | tblBienThe | Phiên bản sản phẩm theo màu – cỡ, giá và tồn kho |
+| # | tblKhachHang | Khách hàng |
+| # | tblNhaCungCap | Nhà cung cấp hàng hóa |
+| # | tblPhieuNhap | Thông tin chung mỗi lần nhập hàng |
+| # | tblChiTietPhieuNhap | Biến thể, số lượng, đơn giá của từng phiếu nhập |
+| # | tblHoaDon | Giao dịch bán hàng/đặt hàng |
+| # | tblChiTietBan | Các biến thể, số lượng, đơn giá trong hóa đơn |
+| # | tblPhieuDoiTra | Giao dịch đổi hàng phát sinh từ hóa đơn |
+| # | tblChiTietDoiTra | Chi tiết biến thể cũ/mới, số lượng và đơn giá được đổi |
+| # | tblLichSuKho | Nhật ký mọi biến động tồn kho của biến thể |
+### 3.1.2. Các mối quan hệ mức khái niệm
+| STT | Quan hệ | Bản số | Diễn giải |
+| # | tblVaiTro – tblTaiKhoan | 1 – N | Một vai trò có nhiều tài khoản |
+| # | tblThuongHieu – tblSanPham | 1 – N | Một thương hiệu có nhiều sản phẩm |
+| # | tblNhaCungCap – tblThuongHieu | 1 – N | Một nhà cung cấp cung ứng nhiều thương hiệu (không bắt buộc) |
+| # | tblSanPham – tblBienThe | 1 – N | Một sản phẩm có nhiều biến thể |
+| # | tblMauSac – tblBienThe | 1 – N | Một màu dùng cho nhiều biến thể |
+| # | tblKichCo – tblBienThe | 1 – N | Một cỡ dùng cho nhiều biến thể |
+| # | tblNhaCungCap – tblPhieuNhap | 1 – N | Một nhà cung cấp có nhiều phiếu nhập |
+| # | tblTaiKhoan – tblPhieuNhap | 1 – N | Một nhân viên lập nhiều phiếu nhập |
+| # | tblPhieuNhap – tblChiTietPhieuNhap | 1 – N | Một phiếu nhập gồm nhiều dòng chi tiết |
+| # | tblBienThe – tblChiTietPhieuNhap | 1 – N | Một biến thể được nhập nhiều lần |
+| # | tblKhachHang – tblHoaDon | 1 – N | Một khách có nhiều hóa đơn (khách lẻ: MaKhachHang null) |
+| # | tblTaiKhoan – tblHoaDon | 1 – N | Một nhân viên lập nhiều hóa đơn |
+| # | tblHoaDon – tblChiTietBan | 1 – N | Một hóa đơn gồm nhiều dòng |
+| # | tblBienThe – tblChiTietBan | 1 – N | Một biến thể được bán nhiều lần |
+| # | tblHoaDon – tblPhieuDoiTra | 1 – N | Một hóa đơn có thể có nhiều phiếu đổi |
+| # | tblPhieuDoiTra – tblChiTietDoiTra | 1 – N | Một phiếu đổi gồm nhiều dòng |
+| # | tblChiTietBan – tblChiTietDoiTra | 1 – N | Dòng đổi gắn với dòng bán gốc |
+| # | tblBienThe – tblChiTietDoiTra | 1 – N | Biến thể trả (MaBienTheTra) và biến thể đổi (MaBienTheDoi) |
+| # | tblBienThe – tblLichSuKho | 1 – N | Một biến thể có nhiều dòng lịch sử kho |
+| # | tblTaiKhoan – tblLichSuKho | 1 – N | Nhân viên thực hiện giao dịch kho |
+### 3.1.3. Sơ đồ ERD
+!! Vẽ ERD 16 thực thể bằng draw.io/dbdiagram.io/SSMS Database Diagram theo bảng quan hệ ở 3.1.2 rồi chèn hình. Mẹo: trong SSMS, chuột phải Database Diagrams > New Database Diagram, chọn cả 16 bảng, chụp màn hình.
+## 3.2. Thiết kế mức logic – Lược đồ quan hệ
+Ký hiệu: khóa chính gạch chân (PK), khóa ngoại (FK).
+@@code
+tblVaiTro(MaVaiTro PK, TenVaiTro, MoTa)
+tblTaiKhoan(MaTaiKhoan PK, MaVaiTro FK, TenDangNhap, MatKhau, HoTen, Email, SDT, TrangThai)
+tblThuongHieu(MaThuongHieu PK, TenThuongHieu, MoTa, TrangThai, MaNhaCungCap FK)
+tblSanPham(MaSanPham PK, MaThuongHieu FK, TenSanPham, MoTa, HinhAnh, TrangThai)
+tblMauSac(MaMauSac PK, TenMauSac, MaMau, TrangThai)
+tblKichCo(MaKichCo PK, TenKichCo, MoTa, TrangThai)
+tblBienThe(MaBienThe PK, MaSanPham FK, MaMauSac FK, MaKichCo FK, GiaBan, GiaNhap, SoLuongTon, TrangThai)
+tblKhachHang(MaKhachHang PK, TenKhachHang, SDT, Email, DiaChi, TrangThai)
+tblNhaCungCap(MaNhaCungCap PK, TenNhaCungCap, SDT, DiaChi, Email, TrangThai)
+tblPhieuNhap(MaPhieuNhap PK, MaNhaCungCap FK, MaTaiKhoan FK, NgayNhap, TrangThai, GhiChu, TongTien)
+tblChiTietPhieuNhap(MaChiTietNhap PK, MaPhieuNhap FK, MaBienThe FK, SoLuongNhap, DonGiaNhap, ThanhTien)
+tblHoaDon(MaHoaDon PK, MaKhachHang FK, MaTaiKhoan FK, NgayLap, NgayXacNhan, LoaiHoaDon, GiamGia, PhuongThucThanhToan, TongTien, TrangThai, DaTruKho, DaHoanKho, GhiChu)
+tblChiTietBan(MaChiTietBan PK, MaHoaDon FK, MaBienThe FK, SoLuong, DonGiaBan, ThanhTien)
+tblPhieuDoiTra(MaPhieuDoiTra PK, MaHoaDon FK, MaTaiKhoan FK, NgayDoiTra, LoaiDoiTra, LyDo, TongTienHoan, TrangThai, GhiChu)
+tblChiTietDoiTra(MaChiTietDoiTra PK, MaPhieuDoiTra FK, MaChiTietBan FK, MaBienTheTra FK, MaBienTheDoi FK, SoLuongTra, SoLuongDoi, DonGiaHoan, DonGiaDoi)
+tblLichSuKho(MaLichSuKho PK, MaBienThe FK, MaTaiKhoan FK, LoaiGiaoDich, SoLuongThayDoi, SoLuongTruoc, SoLuongSau, MaChungTu, NgayGiaoDich, GhiChu)
+@@end
+!! Nhóm 1 trình bày lược đồ quan hệ dạng bảng (Bảng 10). Có thể giữ dạng trên hoặc chuyển thành bảng cho đẹp.
+## 3.3. Thiết kế mức vật lý – Mô tả các bảng dữ liệu
+### 3.3.1. Bảng tblVaiTro
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaVaiTro | INT IDENTITY | PK | Mã vai trò, tự tăng |
+| # | TenVaiTro | NVARCHAR(50) |  | NOT NULL, UNIQUE – Admin, Nhân viên kho, Nhân viên bán hàng, Kế toán |
+| # | MoTa | NVARCHAR(255) |  | Cho phép NULL |
+### 3.3.2. Bảng tblTaiKhoan
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaTaiKhoan | INT IDENTITY | PK | Mã tài khoản |
+| # | MaVaiTro | INT | FK | Tham chiếu tblVaiTro, NOT NULL |
+| # | TenDangNhap | VARCHAR(50) |  | NOT NULL, UNIQUE |
+| # | MatKhau | NVARCHAR(255) |  | NOT NULL – chuỗi PBKDF2$vòng lặp$salt$hash |
+| # | HoTen | NVARCHAR(100) |  | NOT NULL |
+| # | Email | VARCHAR(100) |  | UNIQUE khi khác NULL (chỉ mục lọc UX_TaiKhoan_Email) |
+| # | SDT | VARCHAR(15) |  | Cho phép NULL |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định HoatDong |
+### 3.3.3. Bảng tblThuongHieu
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaThuongHieu | INT IDENTITY | PK | Mã thương hiệu |
+| # | TenThuongHieu | NVARCHAR(100) |  | NOT NULL, UNIQUE |
+| # | MoTa | NVARCHAR(500) |  | Cho phép NULL |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định HoatDong |
+| # | MaNhaCungCap | INT | FK | Tham chiếu tblNhaCungCap, NULL = chưa gán |
+### 3.3.4. Bảng tblSanPham
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaSanPham | INT IDENTITY | PK | Mã sản phẩm |
+| # | MaThuongHieu | INT | FK | Tham chiếu tblThuongHieu, NOT NULL |
+| # | TenSanPham | NVARCHAR(150) |  | NOT NULL |
+| # | MoTa | NVARCHAR(1000) |  | Cho phép NULL |
+| # | HinhAnh | NVARCHAR(500) |  | Đường dẫn ảnh, cho phép NULL |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định HoatDong |
+### 3.3.5. Bảng tblMauSac
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaMauSac | INT IDENTITY | PK | Mã màu sắc |
+| # | TenMauSac | NVARCHAR(50) |  | NOT NULL, UNIQUE |
+| # | MaMau | VARCHAR(10) |  | Mã màu hiển thị (hex), cho phép NULL |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định HoatDong |
+### 3.3.6. Bảng tblKichCo
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaKichCo | INT IDENTITY | PK | Mã kích cỡ |
+| # | TenKichCo | NVARCHAR(20) |  | NOT NULL, UNIQUE |
+| # | MoTa | NVARCHAR(255) |  | Cho phép NULL |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định HoatDong |
+### 3.3.7. Bảng tblBienThe
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaBienThe | INT IDENTITY | PK | Mã biến thể |
+| # | MaSanPham | INT | FK | Tham chiếu tblSanPham |
+| # | MaMauSac | INT | FK | Tham chiếu tblMauSac |
+| # | MaKichCo | INT | FK | Tham chiếu tblKichCo |
+| # | GiaBan | DECIMAL(18,2) |  | NOT NULL, CHECK >= 0 |
+| # | GiaNhap | DECIMAL(18,2) |  | NOT NULL, CHECK >= 0 |
+| # | SoLuongTon | INT |  | NOT NULL, mặc định 0, CHECK >= 0 |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định HoatDong |
+Ràng buộc UNIQUE (MaSanPham, MaMauSac, MaKichCo); chỉ mục IX_BienThe_SanPham.
+### 3.3.8. Bảng tblKhachHang
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaKhachHang | INT IDENTITY | PK | Mã khách hàng |
+| # | TenKhachHang | NVARCHAR(100) |  | NOT NULL |
+| # | SDT | VARCHAR(15) |  | UNIQUE khi khác NULL (UX_KhachHang_SDT) |
+| # | Email | VARCHAR(100) |  | Cho phép NULL |
+| # | DiaChi | NVARCHAR(255) |  | Cho phép NULL |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định HoatDong |
+### 3.3.9. Bảng tblNhaCungCap
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaNhaCungCap | INT IDENTITY | PK | Mã nhà cung cấp |
+| # | TenNhaCungCap | NVARCHAR(150) |  | NOT NULL |
+| # | SDT | VARCHAR(15) |  | UNIQUE khi khác NULL (UX_NhaCungCap_SDT) |
+| # | DiaChi | NVARCHAR(255) |  | Cho phép NULL |
+| # | Email | VARCHAR(100) |  | Cho phép NULL |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định HoatDong |
+### 3.3.10. Bảng tblPhieuNhap
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaPhieuNhap | INT IDENTITY | PK | Mã phiếu nhập |
+| # | MaNhaCungCap | INT | FK | Tham chiếu tblNhaCungCap |
+| # | MaTaiKhoan | INT | FK | Nhân viên lập phiếu |
+| # | NgayNhap | DATETIME2 |  | NOT NULL, mặc định SYSDATETIME(); chỉ mục IX_PhieuNhap_NgayNhap |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định ChoXacNhan |
+| # | GhiChu | NVARCHAR(500) |  | Cho phép NULL |
+| # | TongTien | DECIMAL(18,2) |  | NOT NULL, mặc định 0 |
+### 3.3.11. Bảng tblChiTietPhieuNhap
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaChiTietNhap | INT IDENTITY | PK | Mã chi tiết nhập |
+| # | MaPhieuNhap | INT | FK | Tham chiếu tblPhieuNhap |
+| # | MaBienThe | INT | FK | Tham chiếu tblBienThe |
+| # | SoLuongNhap | INT |  | NOT NULL, CHECK > 0 |
+| # | DonGiaNhap | DECIMAL(18,2) |  | NOT NULL, CHECK >= 0 |
+| # | ThanhTien | DECIMAL(18,2) |  | Cột tính toán PERSISTED = SoLuongNhap × DonGiaNhap |
+### 3.3.12. Bảng tblHoaDon
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaHoaDon | INT IDENTITY | PK | Mã hóa đơn (hiển thị DH-xxxx) |
+| # | MaKhachHang | INT | FK | Tham chiếu tblKhachHang, NULL = khách lẻ |
+| # | MaTaiKhoan | INT | FK | Nhân viên lập hóa đơn |
+| # | NgayLap | DATETIME2 |  | NOT NULL, mặc định SYSDATETIME(); chỉ mục IX_HoaDon_NgayLap |
+| # | NgayXacNhan | DATETIME2 |  | NULL khi chưa hoàn tất |
+| # | LoaiHoaDon | NVARCHAR(20) |  | BanHang hoặc DatHang, mặc định BanHang |
+| # | GiamGia | DECIMAL(18,2) |  | NOT NULL, mặc định 0 |
+| # | PhuongThucThanhToan | NVARCHAR(30) |  | TienMat / ChuyenKhoan / The |
+| # | TongTien | DECIMAL(18,2) |  | NOT NULL, tổng sau giảm giá |
+| # | TrangThai | NVARCHAR(30) |  | ChoXacNhan / DaHoanTat / DaHuy; chỉ mục IX_HoaDon_TrangThai |
+| # | DaTruKho | BIT |  | NOT NULL, mặc định 0 – đã trừ tồn |
+| # | DaHoanKho | BIT |  | NOT NULL, mặc định 0 – đã hoàn tồn |
+| # | GhiChu | NVARCHAR(500) |  | Cho phép NULL |
+### 3.3.13. Bảng tblChiTietBan
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaChiTietBan | INT IDENTITY | PK | Mã chi tiết bán |
+| # | MaHoaDon | INT | FK | Tham chiếu tblHoaDon; chỉ mục IX_ChiTietBan_HoaDon |
+| # | MaBienThe | INT | FK | Tham chiếu tblBienThe |
+| # | SoLuong | INT |  | NOT NULL, CHECK > 0 |
+| # | DonGiaBan | DECIMAL(18,2) |  | NOT NULL, CHECK >= 0 |
+| # | ThanhTien | DECIMAL(18,2) |  | Cột tính toán PERSISTED = SoLuong × DonGiaBan |
+### 3.3.14. Bảng tblPhieuDoiTra
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaPhieuDoiTra | INT IDENTITY | PK | Mã phiếu đổi |
+| # | MaHoaDon | INT | FK | Hóa đơn gốc |
+| # | MaTaiKhoan | INT | FK | Nhân viên xử lý |
+| # | NgayDoiTra | DATETIME2 |  | NOT NULL, mặc định SYSDATETIME() |
+| # | LoaiDoiTra | NVARCHAR(20) |  | NOT NULL – loại đổi/trả |
+| # | LyDo | NVARCHAR(500) |  | Cho phép NULL |
+| # | TongTienHoan | DECIMAL(18,2) |  | NOT NULL, mặc định 0 – chênh lệch |
+| # | TrangThai | NVARCHAR(20) |  | NOT NULL, mặc định ChoXacNhan |
+| # | GhiChu | NVARCHAR(500) |  | Cho phép NULL |
+### 3.3.15. Bảng tblChiTietDoiTra
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaChiTietDoiTra | INT IDENTITY | PK | Mã chi tiết đổi |
+| # | MaPhieuDoiTra | INT | FK | Tham chiếu tblPhieuDoiTra |
+| # | MaChiTietBan | INT | FK | Dòng bán gốc |
+| # | MaBienTheTra | INT | FK | Biến thể khách trả lại |
+| # | MaBienTheDoi | INT | FK | Biến thể thay thế, cho phép NULL |
+| # | SoLuongTra | INT |  | NOT NULL |
+| # | SoLuongDoi | INT |  | NOT NULL, mặc định 0 |
+| # | DonGiaHoan | DECIMAL(18,2) |  | NOT NULL – đơn giá hàng trả |
+| # | DonGiaDoi | DECIMAL(18,2) |  | NOT NULL, mặc định 0 – đơn giá hàng đổi |
+### 3.3.16. Bảng tblLichSuKho
+| STT | Tên trường | Kiểu dữ liệu | Khóa | Ràng buộc / Giải thích |
+| # | MaLichSuKho | INT IDENTITY | PK | Mã lịch sử |
+| # | MaBienThe | INT | FK | Biến thể thay đổi tồn |
+| # | MaTaiKhoan | INT | FK | Người thực hiện |
+| # | LoaiGiaoDich | NVARCHAR(30) |  | NhapHang, BanHang, TraHang, DoiHang, HuyDon, DieuChinh |
+| # | SoLuongThayDoi | INT |  | NOT NULL – dương là nhập, âm là xuất |
+| # | SoLuongTruoc | INT |  | NOT NULL – tồn trước |
+| # | SoLuongSau | INT |  | NOT NULL – tồn sau |
+| # | MaChungTu | INT |  | Mã hóa đơn/phiếu liên quan, cho phép NULL |
+| # | NgayGiaoDich | DATETIME2 |  | NOT NULL, mặc định SYSDATETIME(); chỉ mục (MaBienThe, NgayGiaoDich) |
+| # | GhiChu | NVARCHAR(500) |  | Cho phép NULL |
+## 3.4. Trigger và Stored Procedure
+Hệ thống LUMINA không dùng trigger, stored procedure, view hay function. Toàn bộ nghiệp vụ (trừ kho, cộng kho, ghi doanh thu, đổi hàng, phân quyền) được đặt ở lớp BLL và DAL của ứng dụng, thực hiện trong transaction của Entity Framework Core. Cách làm này giúp dễ kiểm thử, dễ bảo trì bằng C#, và cùng một mã nghiệp vụ chạy nhất quán. Ở mức CSDL, tính toàn vẹn được bảo đảm bằng PRIMARY KEY, UNIQUE, FOREIGN KEY, CHECK (giá và số lượng không âm), DEFAULT và 7 chỉ mục lọc/tìm kiếm.
+!! Báo cáo nhóm 1 có mục 3.4 với 4 trigger và 6 procedure. Nếu cô yêu cầu có trigger/proc, nhóm tự thiết kế thêm (ví dụ: trigger ghi log khi sửa SoLuongTon, procedure thống kê doanh thu theo ngày) rồi bổ sung vào mục này; nếu không thì giữ nguyên đoạn giải thích trên.
+@@page
+# CHƯƠNG 4: XÂY DỰNG CHƯƠNG TRÌNH
+## 4.1. Giới thiệu kiến trúc 3 lớp
+Ứng dụng LuminaApp tổ chức theo kiến trúc 3 lớp, mỗi lớp một trách nhiệm và chỉ gọi xuống lớp liền dưới:
+@@code
+GUI (WinForms UserControl)  ->  BLL (Services)  ->  DAL (Repositories + EF Core)  ->  SQL Server
+              \________ DTO (truyền dữ liệu) ________/        Common (PhanQuyen, PhienDangNhap, VanBan)
+@@end
+### 4.1.1. Lớp DAL (Data Access Layer)
+Gồm AppDbContext, các Entity (TblSanPham, TblBienThe, TblHoaDon…, ánh xạ 16 bảng) và các Repository (BanHangRepository, NhapKhoRepository, DoiTraRepository, BaoCaoRepository…). Mỗi Repository tạo AppDbContext từ DbContextOptions, thực hiện truy vấn LINQ và transaction. Hàm LichSuKhoRepository.GhiAsync là điểm duy nhất thay đổi tồn kho: khóa dòng, kiểm tra không âm, cập nhật SoLuongTon và ghi lịch sử.
+### 4.1.2. Lớp BLL (Business Logic Layer)
+Gồm các Service (AuthService, NguoiDungService, SanPhamService, DanhMucService, SupplierService, CustomerService, NhapKhoService, TonKhoService, BanHangService, DonHangService, DoiTraService, BaoCaoService, TongQuanService, InChungTuService). Service kiểm tra quyền (PhienDangNhap.YeuCauQuyen / YeuCauQuyenGhi), kiểm tra dữ liệu đầu vào rồi gọi Repository.
+### 4.1.3. Lớp GUI (Graphical User Interface)
+Gồm FrmLogin, FrmMain (sidebar + vùng nội dung) và các UserControl: UcTongQuan, UcBanHang, UcDonHang, UcDoiTra, UcKhachHang, UcSanPham, UcDanhMuc, UcNhaCungCap, UcNhapKho, UcTonKho, UcBaoCao, UcNguoiDung. Các điều khiển dùng chung nằm ở GUI/Controls. Các service và form được đăng ký bằng Dependency Injection trong Program.cs (Microsoft.Extensions.Hosting).
+!! Chèn ảnh cây thư mục solution (Solution Explorer) và sơ đồ kiến trúc 3 lớp vẽ bằng draw.io.
+## 4.2. Xây dựng form Đăng nhập
+### 4.2.1. Yêu cầu và kịch bản xử lý
+Người dùng nhập tên đăng nhập và mật khẩu rồi bấm Đăng nhập. Nếu thiếu thông tin hoặc sai thì báo "Sai tên đăng nhập hoặc mật khẩu". Nếu tài khoản bị khóa hoặc vai trò không hợp lệ thì từ chối. Thành công thì lưu phiên đăng nhập và mở form chính. Lần chạy đầu, các tài khoản mẫu còn mật khẩu giữ chỗ được gán mật khẩu mặc định (đã băm) và phải đổi sau khi đăng nhập.
+### 4.2.2. Demo chức năng trên giao diện
+!! Chèn ảnh màn hình đăng nhập (thành công, sai mật khẩu, tài khoản bị khóa).
+### 4.2.3. Code GUI – FrmLogin.cs
+!! Trích đoạn xử lý nút Đăng nhập trong GUI/LOGIN/FrmLogin.cs (khoảng 15–25 dòng).
+### 4.2.4. Code lớp BLL – AuthService.cs và MatKhauHelper.cs
+@@code
+public async Task<KetQuaDangNhap> DangNhapAsync(string tenDangNhap, string matKhau)
+{
+    const string sai = "Sai tên đăng nhập hoặc mật khẩu.";
+    if (string.IsNullOrWhiteSpace(tenDangNhap) || string.IsNullOrEmpty(matKhau))
+        return KetQuaDangNhap.That(sai);
+
+    TblTaiKhoan? taiKhoan = await _taiKhoanRepository.GetByTenDangNhapAsync(tenDangNhap.Trim());
+    // Không tiết lộ là sai tên hay sai mật khẩu
+    if (taiKhoan == null)
+        return KetQuaDangNhap.That(sai);
+    ...
+}
+
+// MatKhauHelper: PBKDF2-SHA256, salt 16 byte, 210.000 vòng lặp
+public static string BamMatKhau(string matKhau)
+{
+    byte[] salt = RandomNumberGenerator.GetBytes(SaltSize);
+    byte[] hash = Rfc2898DeriveBytes.Pbkdf2(matKhau, salt, Iterations, HashAlgorithmName.SHA256, HashSize);
+    return Prefix + "$" + Iterations + "$" + Convert.ToBase64String(salt) + "$" + Convert.ToBase64String(hash);
+}
+@@end
+### 4.2.5. Code lớp DAL – TaiKhoanRepository.cs
+!! Trích hàm GetByTenDangNhapAsync trong DAL/Repositories/TaiKhoanRepository.cs.
+## 4.3. Xây dựng form chính và phân quyền (FrmMain)
+Yêu cầu: sau đăng nhập hiển thị sidebar chỉ gồm các chức năng mà vai trò được phép xem (PhanQuyen.CoQuyen); chọn mục thì nạp UserControl tương ứng vào vùng nội dung; có đổi mật khẩu và đăng xuất.
+@@code
+public static bool CoQuyen(string? tenVaiTro, ChucNang chucNang)
+{
+    return _quyen.TryGetValue(ChuanHoa(tenVaiTro), out var ds) && ds.Contains(chucNang);
+}
+public static bool CoQuyenGhi(string? tenVaiTro, ChucNang chucNang)
+{
+    return _ghi.TryGetValue(ChuanHoa(tenVaiTro), out var ds) && ds.Contains(chucNang);
+}
+@@end
+!! Chèn ảnh FrmMain theo từng vai trò (Admin thấy đủ menu, Kế toán thấy menu hạn chế) và trích đoạn dựng sidebar trong GUI/Main/FrmMain.cs.
+## 4.4. Xây dựng trang Tổng quan (UcTongQuan)
+Hiển thị nhanh các chỉ số (doanh thu, số đơn, tồn kho…) và biểu đồ cột (BieuDoCot) do TongQuanService/TongQuanRepository cung cấp.
+!! Chèn ảnh demo và trích đoạn code UcTongQuan.cs, TongQuanService.cs.
+## 4.5. Xây dựng form Quản lý người dùng (UcNguoiDung)
+Yêu cầu: Admin xem danh sách, thêm tài khoản (gán vai trò), sửa thông tin, đặt lại mật khẩu, khóa/mở khóa; kiểm tra trùng tên đăng nhập, email; không tự khóa chính mình.
+!! Chèn ảnh demo + code GUI (UcNguoiDung.cs), BLL (NguoiDungService.cs), DAL (NguoiDungRepository.cs).
+## 4.6. Xây dựng form Quản lý danh mục (UcDanhMuc)
+Yêu cầu: quản lý thương hiệu, màu sắc, kích cỡ với thêm, sửa, tìm kiếm, lọc và cập nhật trạng thái; kiểm tra trùng tên; không xóa danh mục đã được dùng.
+!! Chèn ảnh demo + code GUI (UcDanhMuc.cs), BLL (DanhMucService.cs), DAL (DanhMucRepository.cs).
+## 4.7. Xây dựng form Quản lý sản phẩm và biến thể (UcSanPham)
+Yêu cầu: thêm/sửa sản phẩm, tìm kiếm và lọc; thêm/sửa biến thể (màu, cỡ, giá nhập, giá bán), chặn biến thể trùng, ngừng kinh doanh thay cho xóa.
+!! Chèn ảnh demo + code GUI (UcSanPham.cs), BLL (SanPhamService.cs), DAL (SanPhamRepository.cs).
+## 4.8. Xây dựng form Quản lý nhà cung cấp (UcNhaCungCap)
+Yêu cầu: thêm, sửa, tìm kiếm nhà cung cấp; kiểm tra số điện thoại không trùng; cập nhật trạng thái.
+!! Chèn ảnh demo + code GUI (UcNhaCungCap.cs), BLL (SupplierService.cs), DAL (SupplierRepository.cs).
+## 4.9. Xây dựng form Quản lý khách hàng (UcKhachHang, FrmLichSuKhach)
+Yêu cầu: quản lý thông tin khách hàng, tra cứu lịch sử mua hàng và đổi hàng của từng khách.
+!! Chèn ảnh demo + code GUI (UcKhachHang.cs, FrmLichSuKhach.cs), BLL (CustomerService.cs), DAL (CustomerRepository.cs).
+## 4.10. Xây dựng form Nhập kho (UcNhapKho)
+### 4.10.1. Yêu cầu và kịch bản xử lý
+Lập phiếu nhập, kiểm tra nhà cung cấp, số lượng và đơn giá, lưu nháp hoặc xác nhận; xác nhận phiếu cộng tồn kho trong transaction.
+### 4.10.2. Demo chức năng trên giao diện
+!! Chèn ảnh trang Nhập kho (tạo phiếu, danh sách phiếu, xác nhận).
+### 4.10.3. Code lớp BLL – NhapKhoService.cs
+@@code
+public Task<int> LuuAsync(int? maNcc, DateTime ngay, List<DongNhapDTO> dong, bool xacNhan, string? ghiChu = null)
+{
+    PhienDangNhap.YeuCauQuyenGhi(ChucNang.NhapKho);
+    if (maNcc == null)
+        throw new InvalidOperationException("Vui lòng chọn nhà cung cấp.");
+    if (dong.Count == 0)
+        throw new InvalidOperationException("Phiếu nhập chưa có sản phẩm nào.");
+    foreach (DongNhapDTO dongNhap in dong)
+        if (dongNhap.SoLuong <= 0)
+            throw new InvalidOperationException("Số lượng nhập phải lớn hơn 0.");
+    foreach (DongNhapDTO dongNhap in dong)
+        if (dongNhap.DonGia <= 0)
+            throw new InvalidOperationException("Giá nhập là bắt buộc và phải lớn hơn 0.");
+
+    int maTaiKhoan = PhienDangNhap.NguoiDung!.MaTaiKhoan;
+    return _repo.LuuAsync(maTaiKhoan, maNcc.Value, thoiDiem, dong, xacNhan, ghiChu);
+}
+@@end
+!! Chèn thêm code GUI (UcNhapKho.cs) và DAL (NhapKhoRepository.cs, hàm XacNhanPhieuAsync).
+## 4.11. Xây dựng form Tồn kho (UcTonKho)
+Yêu cầu: tra cứu tồn theo sản phẩm, màu, cỡ; xem lịch sử biến động kho của từng biến thể (tblLichSuKho).
+!! Chèn ảnh demo + code UcTonKho.cs, TonKhoService.cs, TonKhoRepository.cs, LichSuKhoRepository.cs.
+## 4.12. Xây dựng form Bán hàng (UcBanHang)
+### 4.12.1. Yêu cầu và kịch bản xử lý
+Tìm sản phẩm theo tên (không phân biệt dấu) hoặc mã, chọn biến thể còn tồn, thêm giỏ hàng, chọn khách, nhập giảm giá, chọn phương thức thanh toán, bấm Hoàn tất (trừ kho) hoặc Lưu đơn chờ.
+### 4.12.2. Demo chức năng trên giao diện
+!! Chèn ảnh trang Bán hàng (giỏ hàng, báo thiếu tồn, bán thành công).
+### 4.12.3. Code lớp BLL – BanHangService.cs
+@@code
+public Task<int> LuuDonAsync(int? maKhachHang, IReadOnlyList<DongGioDTO> gio, decimal giamGia, string phuongThuc, bool hoanTat)
+{
+    PhienDangNhap.YeuCauQuyenGhi(ChucNang.BanHang);
+    if (gio == null || gio.Count == 0)
+        throw new InvalidOperationException("Giỏ hàng đang trống.");
+    if (phuongThuc != TienMat && phuongThuc != ChuyenKhoan && phuongThuc != The)
+        throw new InvalidOperationException("Phương thức thanh toán không hợp lệ.");
+    if (giamGia < 0)
+        throw new InvalidOperationException("Giảm giá không hợp lệ.");
+
+    int maTaiKhoan = PhienDangNhap.NguoiDung!.MaTaiKhoan;
+    return _repo.LuuDonAsync(maTaiKhoan, maKhachHang, gio, giamGia, phuongThuc, hoanTat);
+}
+@@end
+### 4.12.4. Code lớp DAL – BanHangRepository.cs (transaction lưu đơn)
+@@code
+var strategy = db.Database.CreateExecutionStrategy();
+return await strategy.ExecuteAsync(async () =>
+{
+    using (var giaoDich = await db.Database.BeginTransactionAsync())
+    {
+        // Giá và tồn kho lấy lại từ database, không tin số liệu từ giao diện
+        ...
+        foreach (DongGioDTO dong in gio)
+        {
+            if (bienThe.SoLuongTon < dong.SoLuong)
+                throw new InvalidOperationException("\"" + dong.Ten + "\" chỉ còn " + bienThe.SoLuongTon + " sản phẩm trong kho.");
+            hoaDon.TblChiTietBans.Add(new TblChiTietBan { MaBienThe = bienThe.MaBienThe, SoLuong = dong.SoLuong, DonGiaBan = bienThe.GiaBan });
+            tongTien += bienThe.GiaBan * dong.SoLuong;
+        }
+        hoaDon.GiamGia = Math.Min(Math.Max(giamGia, 0), tongTien);
+        hoaDon.TongTien = tongTien - hoaDon.GiamGia;
+        db.TblHoaDons.Add(hoaDon);
+        await db.SaveChangesAsync();
+        if (hoanTat)  // chỉ đơn hoàn tất mới trừ kho và ghi lịch sử
+            foreach (DongGioDTO dong in gio)
+                await LichSuKhoRepository.GhiAsync(db, bienThe.MaBienThe, maTaiKhoan, "BanHang", -dong.SoLuong, bienThe.SoLuongTon, hoaDon.MaHoaDon, "Bán tại quầy");
+        await giaoDich.CommitAsync();
+        return hoaDon.MaHoaDon;
+    }
+});
+@@end
+!! Chèn thêm đoạn code GUI xử lý giỏ hàng trong UcBanHang.cs.
+## 4.13. Xây dựng form Quản lý đơn hàng (UcDonHang)
+Yêu cầu: xem, tìm kiếm, lọc đơn theo trạng thái; xác nhận đơn chờ (kiểm tra tồn, trừ kho); hủy đơn chờ xác nhận với lý do; in hóa đơn.
+!! Chèn ảnh demo + code UcDonHang.cs, DonHangService.cs, DonHangRepository.cs.
+## 4.14. Xây dựng form Đổi hàng (UcDoiTra)
+### 4.14.1. Yêu cầu và kịch bản xử lý
+Tìm đơn gốc (mã DH-xxxx hoặc tên khách), chọn dòng hàng, số lượng, lý do, sản phẩm thay thế; hệ thống tính chênh lệch và cập nhật tồn kho.
+### 4.14.2. Code lớp BLL – DoiTraService.cs
+@@code
+public static decimal TinhChenhLech(decimal donGiaTra, int soLuong, decimal? giaThayThe)
+{
+    if (giaThayThe == null)
+        return -donGiaTra * soLuong;
+    return (giaThayThe.Value - donGiaTra) * soLuong;   // > 0 thu thêm, < 0 hoàn lại
+}
+
+public Task<KetQuaDoiTraDTO> XacNhanAsync(int maHoaDon, int maChiTietBan, int soLuong, string? lyDo, int? maBienTheDoi)
+{
+    PhienDangNhap.YeuCauQuyenGhi(ChucNang.DoiTra);
+    if (maBienTheDoi == null)
+        throw new InvalidOperationException("Cửa hàng chỉ áp dụng đổi hàng, không nhận trả hàng hoàn tiền. Vui lòng chọn sản phẩm thay thế.");
+    if (string.IsNullOrWhiteSpace(lyDo))
+        throw new InvalidOperationException("Vui lòng chọn lý do.");
+    int maTaiKhoan = PhienDangNhap.NguoiDung!.MaTaiKhoan;
+    return _repo.XacNhanAsync(maTaiKhoan, maHoaDon, maChiTietBan, soLuong, lyDo.Trim(), maBienTheDoi);
+}
+@@end
+!! Chèn ảnh demo đổi hàng + code UcDoiTra.cs và DoiTraRepository.cs (hàm XacNhanAsync).
+## 4.15. Xây dựng form Báo cáo và thống kê (UcBaoCao)
+Yêu cầu: chọn khoảng ngày và cách gom nhóm (ngày/tháng/năm), hiển thị biểu đồ doanh thu, top sản phẩm bán chạy, tồn kho theo màu – cỡ, số đơn theo trạng thái.
+@@code
+public Task<BaoCaoDTO> LayAsync(DateTime tuNgay, DateTime denNgay, string nhom)
+{
+    PhienDangNhap.YeuCauQuyen(ChucNang.BaoCao);
+    if (denNgay < tuNgay)
+        throw new ArgumentException("Ngày kết thúc phải sau ngày bắt đầu.");
+    return _repo.LayAsync(tuNgay, denNgay, nhom);
+}
+@@end
+!! Chèn ảnh demo + code UcBaoCao.cs, BieuDoBaoCao.cs, BaoCaoRepository.cs.
+@@page
+# CHƯƠNG 5: KẾT QUẢ THỬ NGHIỆM
+## 5.1. Môi trường và phương pháp kiểm thử
+Môi trường: Windows [[10/11]], .NET 10, SQL Server [[phiên bản đang dùng]], dữ liệu mẫu từ LuminaData.sql. Phương pháp: kiểm thử hộp đen theo chức năng, dùng 4 tài khoản tương ứng 4 vai trò.
+## 5.2. Bảng kịch bản kiểm thử (Test Cases)
+Cột Kết quả mong đợi được soạn theo quy tắc nghiệp vụ trong code. Người kiểm thử chạy thật rồi điền Kết quả thực tế và Đạt/Không đạt.
+| Mã TC | Chức năng | Dữ liệu / Thao tác | Kết quả mong đợi | Kết quả thực tế | Đạt? |
+| TC01 | Đăng nhập | Tên và mật khẩu đúng | Vào FrmMain, menu đúng vai trò | [[điền]] | [[ ]] |
+| TC02 | Đăng nhập | Sai mật khẩu | Báo "Sai tên đăng nhập hoặc mật khẩu" | [[điền]] | [[ ]] |
+| TC03 | Đăng nhập | Để trống tên/mật khẩu | Báo lỗi, không đăng nhập | [[điền]] | [[ ]] |
+| TC04 | Đăng nhập | Tài khoản bị khóa | Từ chối đăng nhập | [[điền]] | [[ ]] |
+| TC05 | Phân quyền | Kế toán mở các màn hình | Chỉ xem, không có nút ghi; không thấy Bán hàng | [[điền]] | [[ ]] |
+| TC06 | Phân quyền | Nhân viên kho vào Bán hàng | Không có mục menu | [[điền]] | [[ ]] |
+| TC07 | Người dùng | Admin tạo tài khoản trùng tên đăng nhập | Báo trùng, không lưu | [[điền]] | [[ ]] |
+| TC08 | Người dùng | Admin khóa tài khoản | Tài khoản không đăng nhập được | [[điền]] | [[ ]] |
+| TC09 | Danh mục | Thêm màu sắc trùng tên | Báo lỗi trùng | [[điền]] | [[ ]] |
+| TC10 | Sản phẩm | Thêm biến thể trùng Màu – Cỡ | Hệ thống chặn | [[điền]] | [[ ]] |
+| TC11 | Sản phẩm | Nhập giá bán âm | Báo lỗi dữ liệu | [[điền]] | [[ ]] |
+| TC12 | Nhà cung cấp | Thêm SĐT trùng | Báo lỗi trùng SĐT | [[điền]] | [[ ]] |
+| TC13 | Nhập kho | Lưu phiếu không chọn nhà cung cấp | "Vui lòng chọn nhà cung cấp." | [[điền]] | [[ ]] |
+| TC14 | Nhập kho | Số lượng = 0 | "Số lượng nhập phải lớn hơn 0." | [[điền]] | [[ ]] |
+| TC15 | Nhập kho | Xác nhận phiếu hợp lệ | Phiếu Đã nhập kho, tồn tăng đúng | [[điền]] | [[ ]] |
+| TC16 | Nhập kho | Sửa phiếu đã nhập kho | Không cho sửa | [[điền]] | [[ ]] |
+| TC17 | Bán hàng | Giỏ hàng trống bấm Hoàn tất | "Giỏ hàng đang trống." | [[điền]] | [[ ]] |
+| TC18 | Bán hàng | Mua vượt tồn kho | Báo "chỉ còn X sản phẩm", không lưu | [[điền]] | [[ ]] |
+| TC19 | Bán hàng | Bán hợp lệ, Hoàn tất | Hóa đơn DaHoanTat, tồn giảm, có lịch sử kho | [[điền]] | [[ ]] |
+| TC20 | Bán hàng | Giảm giá lớn hơn tổng tiền | Giảm giá bị giới hạn bằng tổng tiền | [[điền]] | [[ ]] |
+| TC21 | Bán hàng | Lưu đơn chờ | Trạng thái ChoXacNhan, tồn không đổi | [[điền]] | [[ ]] |
+| TC22 | Đơn hàng | Hủy đơn chờ xác nhận | Trạng thái DaHuy, không tính doanh thu | [[điền]] | [[ ]] |
+| TC23 | Đơn hàng | Hủy đơn đã hoàn tất | Không cho hủy trực tiếp | [[điền]] | [[ ]] |
+| TC24 | Đổi hàng | Đổi trên đơn chưa hoàn tất | Báo đơn chưa hoàn tất | [[điền]] | [[ ]] |
+| TC25 | Đổi hàng | Không chọn sản phẩm thay thế | Báo chỉ áp dụng đổi hàng | [[điền]] | [[ ]] |
+| TC26 | Đổi hàng | Đổi vượt số lượng đã mua | Hệ thống chặn | [[điền]] | [[ ]] |
+| TC27 | Đổi hàng | Đổi hợp lệ | Tồn biến thể cũ tăng, biến thể mới giảm, tính đúng chênh lệch | [[điền]] | [[ ]] |
+| TC28 | Báo cáo | Ngày kết thúc nhỏ hơn ngày bắt đầu | Báo lỗi khoảng ngày | [[điền]] | [[ ]] |
+| TC29 | Báo cáo | Xem báo cáo theo tháng | Biểu đồ và số liệu khớp dữ liệu | [[điền]] | [[ ]] |
+## 5.3. Kết quả theo từng chức năng
+!! Với mỗi mục 5.3.1 Đăng nhập và phân quyền; 5.3.2 Danh mục; 5.3.3 Sản phẩm và biến thể; 5.3.4 Nhập kho; 5.3.5 Bán hàng; 5.3.6 Đổi hàng; 5.3.7 Báo cáo: chụp ảnh màn hình thật khi chạy test case rồi viết 2–3 câu nhận xét.
+## 5.4. Tổng hợp kết quả kiểm thử
+!! Điền sau khi chạy test: tổng số test case, số đạt, số không đạt, danh sách lỗi đã phát hiện và cách khắc phục.
+@@page
+# CHƯƠNG 6: ĐÁNH GIÁ, HẠN CHẾ VÀ HƯỚNG PHÁT TRIỂN
+## 6.1. Đánh giá mức độ hoàn thành yêu cầu
+### 6.1.1. Về chức năng
+| Nhóm chức năng | Mức độ | Nhận xét |
+| Quản lý người dùng và phân quyền | [[Hoàn thành]] | Phân quyền 4 vai trò, 2 mức XEM/GHI, kiểm tra tại BLL |
+| Danh mục, sản phẩm, biến thể, nhà cung cấp, khách hàng | [[Hoàn thành]] | Có tìm kiếm, lọc, ngừng hoạt động thay vì xóa |
+| Nhập kho và tồn kho | [[Hoàn thành]] | Xác nhận phiếu cộng tồn trong transaction, có lịch sử kho |
+| Bán hàng và đơn hàng | [[Hoàn thành]] | Ba trạng thái đơn, trừ kho khi hoàn tất, in hóa đơn |
+| Đổi hàng | [[Hoàn thành]] | Tính chênh lệch, kiểm soát số lượng đã đổi |
+| Báo cáo thống kê | [[Hoàn thành]] | Doanh thu theo ngày/tháng/năm, top bán chạy, tồn theo màu – cỡ |
+!! Nhóm tự đánh giá lại mức độ (Hoàn thành / Một phần) sau khi kiểm thử.
+### 6.1.2. Về kỹ thuật và kiến trúc
+- Kiến trúc: tách 3 lớp GUI – BLL – DAL, dùng DTO và Dependency Injection; dễ bảo trì và mở rộng.
+- Truy cập dữ liệu: Entity Framework Core với LINQ; transaction và execution strategy cho các nghiệp vụ thay đổi tồn kho; giá và tồn luôn đọc lại từ CSDL.
+- Bảo mật: mật khẩu băm PBKDF2-SHA256 có salt, thông báo đăng nhập không lộ thông tin, phân quyền kiểm tra tại BLL chứ không chỉ ẩn menu.
+- Giao diện và trải nghiệm: sidebar theo vai trò, tìm kiếm không phân biệt dấu, thông báo lỗi bằng tiếng Việt dễ hiểu, có biểu đồ trực quan.
+## 6.2. Hạn chế của hệ thống
+- Ứng dụng desktop chạy trên Windows, chưa có phiên bản web/di động; chưa bán hàng trực tuyến.
+- Chưa tích hợp quét mã vạch, máy in hóa đơn nhiệt và cổng thanh toán điện tử (chuyển khoản/thẻ chỉ ghi nhận phương thức).
+- Chưa có chương trình khuyến mãi, tích điểm khách hàng; giảm giá nhập tay theo hóa đơn.
+- Chỉ phục vụ một cửa hàng/một kho; chưa hỗ trợ nhiều chi nhánh.
+- Không dùng trigger/stored procedure nên logic phụ thuộc ứng dụng; chưa có sao lưu tự động.
+- [[Bổ sung hạn chế khác mà nhóm gặp thực tế, ví dụ kiểm thử còn ít, chưa kiểm thử tải]]
+## 6.3. Hướng phát triển trong tương lai
+- Phát triển website/ứng dụng di động và tích hợp bán hàng trực tuyến.
+- Tích hợp quét mã vạch/QR, máy in hóa đơn nhiệt, cổng thanh toán (VNPay, MoMo…).
+- Thêm chương trình khuyến mãi, mã giảm giá, tích điểm và phân hạng khách hàng.
+- Hỗ trợ nhiều chi nhánh, chuyển kho giữa các kho.
+- Báo cáo nâng cao (lợi nhuận, dự báo nhập hàng, cảnh báo tồn thấp), xuất Excel/PDF.
+- Chuyển sang ASP.NET Core Web API để dùng chung cho nhiều giao diện.
+@@page
+# KẾT LUẬN
+Qua quá trình thực hiện đề tài "Xây dựng hệ thống quản lý cửa hàng thời trang LUMINA", nhóm 5 đã phân tích nghiệp vụ, thiết kế cơ sở dữ liệu gồm 16 bảng ở chuẩn 3NF, và xây dựng ứng dụng Windows Forms theo kiến trúc 3 lớp trên nền tảng .NET và SQL Server. Hệ thống đáp ứng các nghiệp vụ cốt lõi của cửa hàng: quản lý sản phẩm theo biến thể, nhập hàng, bán hàng, đổi hàng, theo dõi tồn kho, phân quyền 4 vai trò và báo cáo thống kê.
+Thông qua đề tài, các thành viên củng cố kiến thức về lập trình C#, Entity Framework Core, thiết kế cơ sở dữ liệu, xử lý transaction và làm việc nhóm. Dù vậy, hệ thống còn một số hạn chế đã nêu ở Chương 6 và nhóm sẽ tiếp tục hoàn thiện trong tương lai. Nhóm xin chân thành cảm ơn cô ThS. Lê Cẩm Tú đã hướng dẫn trong suốt quá trình thực hiện.
+@@page
+# TÀI LIỆU THAM KHẢO
+- International Trade Administration. Vietnam – eCommerce. U.S. Department of Commerce.
+- Cục Thống kê Việt Nam. Tình hình kinh tế – xã hội quý IV và năm 2025.
+- Microsoft. Entity Framework Core documentation. https://learn.microsoft.com/ef/core/
+- Microsoft. Windows Forms documentation. https://learn.microsoft.com/dotnet/desktop/winforms/
+- Microsoft. SQL Server documentation. https://learn.microsoft.com/sql/
+- Microsoft. Rfc2898DeriveBytes.Pbkdf2 Method. https://learn.microsoft.com/dotnet/api/system.security.cryptography.rfc2898derivebytes.pbkdf2
+- [[Bổ sung giáo trình Lập trình .NET của học phần và slide bài giảng của cô, theo chuẩn APA/IEEE]]
+# PHỤ LỤC
+## Phụ lục A. Cấu trúc thư mục dự án
+@@code
+Database/    LuminaDB.sql (tạo CSDL, 16 bảng), LuminaData.sql (dữ liệu mẫu), Patch_*.sql
+LuminaApp/
+  BLL/       AuthService, NguoiDungService, SanPhamService, DanhMucService, SupplierService,
+             CustomerService, NhapKhoService, TonKhoService, BanHangService, DonHangService,
+             DoiTraService, BaoCaoService, TongQuanService, InChungTuService, MatKhauHelper
+  DAL/       AppDbContext, DatabaseChecker, Entities/ (16 bảng), Repositories/
+  DTO/       BanHangDTO, BaoCaoDTO, DoiTraDTO, ... (truyền dữ liệu giữa các lớp)
+  Common/    PhanQuyen, PhienDangNhap, VanBan, GiaoDien
+  GUI/       LOGIN (FrmLogin, Program), Main (FrmMain, DlgDoiMatKhau), Views/*, Controls/*
+@@end
+## Phụ lục B. Hướng dẫn cài đặt và chạy
+- Chạy LuminaDB.sql rồi LuminaData.sql trong SQL Server Management Studio để tạo CSDL và nạp dữ liệu mẫu.
+- Mở LuminaApp.csproj bằng Visual Studio (.NET 10), chỉnh chuỗi kết nối nếu cần rồi chạy (F5).
+- Lần chạy đầu, tài khoản mẫu được gán mật khẩu mặc định; đăng nhập rồi đổi mật khẩu.
+!! Ghi rõ chuỗi kết nối nhóm dùng và danh sách tài khoản demo (tên đăng nhập – vai trò). Không ghi mật khẩu thật vào báo cáo nộp công khai.
+## Phụ lục C. Mã nguồn đầy đủ
+!! Dán mã nguồn hoặc đính kèm link GitHub của dự án (nếu cô cho phép nộp link).
