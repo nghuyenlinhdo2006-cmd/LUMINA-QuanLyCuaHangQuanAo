@@ -429,3 +429,5 @@ FodyWeavers.xsd
 *.sqlite
 # Local application settings
 LuminaApp/appsettings.jsonBaoCao/
+
+BaoCao/
